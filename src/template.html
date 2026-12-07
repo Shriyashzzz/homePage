@@ -590,6 +590,11 @@
                     Publishing emails subscribers from a background queue (Redis
                     + BullMQ), so it never waits on anyone's inbox.
                   </p>
+                  <p>
+                    Readers can comment and like without an account. Guests
+                    leave a name and email for comments, and likes need
+                    nothing at all, with spam limits on the server.
+                  </p>
                 </div>
                 <ul class="projectTags" aria-label="Built with">
                   <li>TypeScript</li>
@@ -1326,6 +1331,12 @@
                     reader feedback form that reuses the email queue, and
                     lazy-loaded each page so visitors only download what they
                     open.
+                  </li>
+                  <li>
+                    Let readers comment and like without signing up: guest
+                    comments take a name and email that stays private, likes
+                    use an anonymous browser id, and per-IP limits plus a
+                    honeypot field keep spam out.
                   </li>
                   <li>
                     Wrote Jest/SuperTest tests for the posts and newsletter APIs
