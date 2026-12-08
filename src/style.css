@@ -328,7 +328,7 @@ header {
   text-wrap: pretty;
 
   .heroImage {
-    width: clamp(240px, 28vw, 320px);
+    width: clamp(325px, 40vw, 420px);
     aspect-ratio: 1 / 1;
     object-fit: cover;
     position: relative;
